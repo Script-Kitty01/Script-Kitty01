@@ -12,31 +12,31 @@ I build software where model capabilities meet practical engineering constraints
 
 My recent work includes persistent-memory AI systems, codebase intelligence, multi-agent developer tooling, endpoint detection and response, and quantitative trading software.
 
-## Technical Focus
+## Skills
 
 **Languages**
 
 Python, C++, Java, JavaScript, TypeScript, SQL, Bash
 
-**AI and Data**
+**AI and Machine Learning**
 
-LLM agents, RAG, LangGraph, LangChain, embeddings, semantic search, vector databases, semantic caching, model routing, structured generation, PyTorch, TensorFlow
+LLM agents, retrieval-augmented generation (RAG), LangGraph, LangChain, embeddings, semantic search, vector databases, semantic caching, model routing, structured generation, PyTorch, TensorFlow
 
-**Backend and APIs**
+**Backend and Databases**
 
-FastAPI, REST APIs, asynchronous systems, authentication, RBAC, JWT, PostgreSQL, CockroachDB, DuckDB, SQLite, Redis
+FastAPI, REST APIs, asynchronous systems, authentication, role-based access control (RBAC), JWT, PostgreSQL, CockroachDB, DuckDB, SQLite, Redis
 
 **Infrastructure and DevOps**
 
 Docker, Kubernetes, AWS, Alibaba Cloud, Linux, Git, GitHub Actions, CI/CD
 
-**Security and Performance**
+**Security and Systems Performance**
 
-Threat detection, MITRE ATT&CK mapping, PII detection, prompt-injection defenses, ROCm, HIP, quantization, GPU inference, token optimization
+Threat detection, MITRE ATT&CK mapping, PII detection, prompt-injection defenses, AMD ROCm, HIP, quantization, GPU inference, token optimization
 
-## Selected Work
+## Hackathons
 
-### MemoryAgent
+### Qwen Cloud Hackathon — MemoryAgent
 
 Persistent-memory LLM gateway for the Qwen Cloud Hackathon.
 
@@ -46,12 +46,12 @@ Persistent-memory LLM gateway for the Qwen Cloud Hackathon.
 - Ebbinghaus-style forgetting, semantic caching, PII detection, and prompt-injection defenses
 - Docker and Kubernetes deployment support
 
-[Hackathon](https://qwencloud-hackathon.devpost.com/) |
+[Hackathon page](https://qwencloud-hackathon.devpost.com/) |
 [Repository](https://github.com/Script-Kitty01/qwern-cloud-hackathon-memory-agent)
 
-### Kutaar
+### AMD AI DevMaster — Kutaar
 
-Private, multi-agent engineering system developed for the AMD AI DevMaster Hackathon.
+Private, multi-agent engineering system built for the AMD AI DevMaster Hackathon.
 
 - LangGraph workflow with six specialized engineering agents
 - Local codebase RAG powered by ChromaDB
@@ -61,7 +61,7 @@ Private, multi-agent engineering system developed for the AMD AI DevMaster Hacka
 
 [Repository](https://github.com/Script-Kitty01/devMaster_amd)
 
-### Columbina
+### CockroachDB AI Hackathon — Columbina
 
 AI-assisted endpoint detection and response system.
 
@@ -71,10 +71,10 @@ AI-assisted endpoint detection and response system.
 - AI-assisted alert triage with analyst feedback
 - Multi-tenant backend with FastAPI and a React and TypeScript dashboard
 
-[Hackathon](https://cockroachdb-ai.devpost.com/) |
+[Hackathon page](https://cockroachdb-ai.devpost.com/) |
 [Repository](https://github.com/Script-Kitty01/columbina--ai-powered-edr-system)
 
-### Act II Agent System
+### AMD Developer Hackathon: Act II — Agent System
 
 Token-budget-aware agentic inference system built for the AMD Developer Hackathon.
 
@@ -84,10 +84,10 @@ Token-budget-aware agentic inference system built for the AMD Developer Hackatho
 - Dockerized evaluation pipeline
 - Fireworks AI integration for low-latency inference
 
-[Hackathon](https://lablab.ai/ai-hackathons/amd-developer-hackathon-act-ii) |
+[Hackathon page](https://lablab.ai/ai-hackathons/amd-developer-hackathon-act-ii) |
 [Repository](https://github.com/Script-Kitty01/amd-hackathon)
 
-### RepoFlare
+### IBM Bob 2.0 — RepoFlare
 
 Incremental repository intelligence and deterministic change-impact analysis.
 
@@ -99,6 +99,8 @@ Incremental repository intelligence and deterministic change-impact analysis.
 
 [Repository](https://github.com/Tahleels/repoflare) |
 [Demo](https://repoflare.vercel.app/)
+
+## Other Projects
 
 ### HedgeMePlease
 
@@ -112,16 +114,39 @@ Quantitative options-trading daemon using realized-volatility forecasting.
 
 [Repository](https://github.com/Jashwanth63/HedgeMePlease/tree/add-plan-md)
 
-## Problem Solving
+## LeetCode
 
-I use LeetCode to maintain consistent practice in data structures, algorithms, databases, and implementation.
+Regular practice in data structures, algorithms, databases, and implementation.
 
-- 423 C++ problems
-- 65 MySQL problems
-- 10 JavaScript problems
-- Current focus: arrays, strings, hash tables, dynamic programming, sorting, and database queries
+<div align="center">
 
-[LeetCode Profile](https://leetcode.com/u/aamira6205/)
+<a href="https://leetcode.com/u/aamira6205/">
+  <img src="https://img.shields.io/badge/423-C%2B%2B%20Problems-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="423 C++ problems" />
+</a>
+<a href="https://leetcode.com/u/aamira6205/">
+  <img src="https://img.shields.io/badge/65-MySQL%20Problems-4479A1?style=for-the-badge&logo=mysql" alt="65 MySQL problems" />
+</a>
+<a href="https://leetcode.com/u/aamira6205/">
+  <img src="https://img.shields.io/badge/10-JavaScript%20Problems-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="10 JavaScript problems" />
+</a>
+<a href="https://leetcode.com/u/aamira6205/">
+  <img src="https://img.shields.io/badge/Rank-208K-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode rank 208K" />
+</a>
+
+</div>
+
+### Current DSA Focus
+
+```text
+Arrays / Strings       ████████████████████
+Hash Tables            █████████████████
+Dynamic Programming    ███████████
+Math                   ███████████
+Sorting                ███████
+Backtracking           ████
+Divide & Conquer       ███
+Database / SQL         ███████
+```
 
 <div align="center">
 
@@ -131,15 +156,14 @@ I use LeetCode to maintain consistent practice in data structures, algorithms, d
 
 </div>
 
-## Development Profiles
+Profile: [aamira6205](https://leetcode.com/u/aamira6205/)
+
+## GitHub Activity
 
 <div align="center">
 
 <a href="https://github.com/Script-Kitty01">
   <img src="https://img.shields.io/badge/GitHub-Script--Kitty01-181717?style=flat-square&logo=github" alt="GitHub profile" />
-</a>
-<a href="https://leetcode.com/u/aamira6205/">
-  <img src="https://img.shields.io/badge/LeetCode-aamira6205-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode profile" />
 </a>
 
 </div>
