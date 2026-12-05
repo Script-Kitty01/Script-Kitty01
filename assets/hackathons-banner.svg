@@ -1,15 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" role="img" aria-labelledby="title">
   <title id="title">Hackathons</title>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101c2c"/>
-      <stop offset="1" stop-color="#123a56"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="120" rx="12" fill="url(#background)"/>
-  <path d="M0 94h1200" stroke="#38bdf8" stroke-opacity=".35" stroke-width="2"/>
-  <path d="M900 0h300v120H780z" fill="#38bdf8" fill-opacity=".08"/>
-  <path d="M1020 0h180v120H900z" fill="#38bdf8" fill-opacity=".08"/>
-  <rect x="48" y="34" width="5" height="52" rx="2.5" fill="#38bdf8"/>
-  <text x="76" y="78" fill="#f1f5f9" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="3">HACKATHONS</text>
+  <rect x="0.5" y="0.5" width="1199" height="79" rx="8" fill="url(#bg)" stroke="#30363d"/>
+  <rect x="20" y="18" width="4" height="44" rx="2" fill="#38bdf8"/>
+  <path d="M980 0h220v80H920z" fill="#38bdf8" fill-opacity="0.05"/>
+  <path d="M1070 0h130v80H1010z" fill="#38bdf8" fill-opacity="0.06"/>
+  <rect x="20" y="72" width="420" height="1.5" fill="url(#accent)"/>
+  <text x="40" y="42" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2.5">HACKATHONS</text>
+  <text x="40" y="62" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="1.2">AI INFRASTRUCTURE  /  SECURITY  /  CODE INTELLIGENCE  /  QUANT SYSTEMS</text>
 </svg>
