@@ -14,27 +14,43 @@ My recent work includes persistent-memory AI systems, codebase intelligence, mul
 
 ## Skills
 
-**Languages**
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,bash" alt="Python, C++, Java, JavaScript, TypeScript, and Bash" />
 
 Python, C++, Java, JavaScript, TypeScript, SQL, Bash
 
-**AI and Machine Learning**
+### AI and LLM Systems
 
-LLM agents, retrieval-augmented generation (RAG), LangGraph, LangChain, embeddings, semantic search, vector databases, semantic caching, model routing, structured generation, PyTorch, TensorFlow
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" alt="PyTorch and TensorFlow" />
 
-**Backend and Databases**
+LLM agents, LangChain, LangGraph, retrieval-augmented generation (RAG), embeddings, vector retrieval, semantic memory, semantic caching, model routing, structured outputs, prompt design, model quantization, inference optimization
 
-FastAPI, REST APIs, asynchronous systems, authentication, role-based access control (RBAC), JWT, PostgreSQL, CockroachDB, DuckDB, SQLite, Redis
+### Backend and Data
 
-**Infrastructure and DevOps**
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mysql,sqlite,redis" alt="FastAPI, Node.js, PostgreSQL, MySQL, SQLite, and Redis" />
 
-Docker, Kubernetes, AWS, Alibaba Cloud, Linux, Git, GitHub Actions, CI/CD
+FastAPI, Node.js, REST APIs, OpenAI-compatible APIs, asynchronous services, JSON-RPC, authentication, RBAC, JWT, PostgreSQL, CockroachDB, pgvector, DuckDB, SQLite, Redis, MySQL, ChromaDB
 
-**Security and Systems Performance**
+### Cloud and DevOps
 
-Threat detection, MITRE ATT&CK mapping, PII detection, prompt-injection defenses, AMD ROCm, HIP, quantization, GPU inference, token optimization
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,githubactions" alt="AWS, Docker, Kubernetes, Linux, Git, and GitHub Actions" />
+
+AWS, Alibaba Cloud, Docker, Kubernetes, Linux, Git, GitHub Actions, CI/CD, containerized deployment
+
+### Security and Performance
+
+Endpoint detection and response, threat detection, MITRE ATT&CK mapping, security auditing with Bandit and Semgrep, PII detection, prompt-injection defenses, AMD ROCm, HIP, GPU inference, quantization, token-budget optimization, content-hash caching
+
+### Data Analysis and Trading Systems
+
+SQL, AST-based code analysis, dependency graphs, HAR volatility modeling, realized-volatility forecasting, options strategies, paper trading, risk limits, capital drawdown controls
 
 ## Hackathons
+
+<p align="center">
+  <img src="./assets/hackathons-banner.svg" alt="Hackathons" width="100%" />
+</p>
 
 ### Qwen Cloud Hackathon — MemoryAgent
 
@@ -101,6 +117,10 @@ Incremental repository intelligence and deterministic change-impact analysis.
 [Demo](https://repoflare.vercel.app/)
 
 ## Other Projects
+
+<p align="center">
+  <img src="./assets/other-projects-banner.svg" alt="Other Projects" width="100%" />
+</p>
 
 ### HedgeMePlease
 

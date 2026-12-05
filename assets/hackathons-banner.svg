@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="title">
+  <title id="title">Hackathons</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101c2c"/>
+      <stop offset="1" stop-color="#123a56"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="120" rx="12" fill="url(#background)"/>
+  <path d="M0 94h1200" stroke="#38bdf8" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M900 0h300v120H780z" fill="#38bdf8" fill-opacity=".08"/>
+  <path d="M1020 0h180v120H900z" fill="#38bdf8" fill-opacity=".08"/>
+  <rect x="48" y="34" width="5" height="52" rx="2.5" fill="#38bdf8"/>
+  <text x="76" y="78" fill="#f1f5f9" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="3">HACKATHONS</text>
+</svg>

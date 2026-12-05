@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="title">
+  <title id="title">Other Projects</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17172b"/>
+      <stop offset="1" stop-color="#332452"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="120" rx="12" fill="url(#background)"/>
+  <path d="M0 94h1200" stroke="#b69aff" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M900 0h300v120H780z" fill="#b69aff" fill-opacity=".08"/>
+  <path d="M1020 0h180v120H900z" fill="#b69aff" fill-opacity=".08"/>
+  <rect x="48" y="34" width="5" height="52" rx="2.5" fill="#b69aff"/>
+  <text x="76" y="78" fill="#f1f5f9" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="3">OTHER PROJECTS</text>
+</svg>
